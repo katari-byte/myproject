@@ -1,0 +1,5 @@
+student_id,grade_avg,attendance_rate,lms_logins_per_week,time_on_task_minutes,missing_assignments,risk_label,prior_risk_flag
+221FA04001,62,0.78,1,40,4,1,1
+221FA04025,88,0.97,5,180,0,0,0
+221FA04110,70,0.85,2,90,2,0,0
+221FA04245,55,0.72,0,25,6,1,1
